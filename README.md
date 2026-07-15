@@ -1,16 +1,22 @@
-## Hi there 👋
+# Justus Philippsen
 
-<!--
-**Justus-Philippsen/Justus-Philippsen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. student in Banking & Finance at TH Köln, with an interest in financial advisory, investments and quantitative finance.
 
-Here are some ideas to get you started:
+## Focus Areas
+- Financial Advisory and Corporate Finance
+- Equity Research and Company Valuation
+- Portfolio Management and Capital Markets
+- Derivatives and Risk Management
+- Quantitative Financial Analysis with Python and Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+Current projects in development:
+- Options Valuation and Risk Analysis with Black-Scholes-Merton
+- DCF Valuation and Equity Research
+- Multi-Factor Equity Strategy Backtest
+
+## Tools
+Python | Excel | Power BI | KNIME | GitHub
+
+## Contact
+[LinkedIn] https://www.linkedin.com/in/justus-philippsen-5b33b036a
